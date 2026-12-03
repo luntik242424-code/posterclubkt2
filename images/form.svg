@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+  <title>FORM: геометрические фигуры на светлом фоне</title>
+  <rect width="600" height="800" fill="#e9e4d7"/>
+  <text x="42" y="100" font-family="Arial,sans-serif" font-size="80" font-weight="700" letter-spacing="-5" fill="#171717">FORM</text>
+  <circle cx="300" cy="310" r="158" fill="#f05a28"/>
+  <path d="M142 310h316v158H142z" fill="#b8c2ad"/>
+  <path d="M142 468a158 158 0 0 1 316 0v158H142z" fill="#171717"/>
+  <circle cx="300" cy="547" r="79" fill="#e9e4d7"/>
+  <path d="M42 718h516" stroke="#171717" stroke-width="2"/>
+  <text x="42" y="754" font-family="Arial,sans-serif" font-size="18" fill="#171717">ГЕОМЕТРИЯ В ПРОСТОМ</text>
+</svg>
