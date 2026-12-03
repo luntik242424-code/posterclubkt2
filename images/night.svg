@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+  <title>NIGHT: светящийся круг и ступени в тёмном пространстве</title>
+  <rect width="600" height="800" fill="#202b3c"/>
+  <text x="42" y="100" font-family="Arial,sans-serif" font-size="80" font-weight="700" letter-spacing="-5" fill="#f1eddf">NIGHT</text>
+  <circle cx="350" cy="305" r="128" fill="#d5ee70"/>
+  <path d="M0 600h130V490h110V380h110v420H0z" fill="#475574"/>
+  <path d="M240 490h110V380h110V270h140v530H240z" fill="#151d2b"/>
+  <path d="M42 718h516" stroke="#f1eddf" stroke-width="2"/>
+  <text x="42" y="754" font-family="Arial,sans-serif" font-size="18" fill="#f1eddf">ПОСЛЕ ЗАКАТА</text>
+</svg>
