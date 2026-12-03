@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+  <title>MOTION: ритмичные линии и оранжевый круг</title>
+  <rect width="600" height="800" fill="#c6d0bb"/>
+  <text x="42" y="100" font-family="Arial,sans-serif" font-size="80" font-weight="700" letter-spacing="-5" fill="#171717">MOTION</text>
+  <circle cx="390" cy="315" r="110" fill="#f05a28"/>
+  <g fill="none" stroke="#171717" stroke-width="13">
+    <path d="M-30 590C170 590 120 190 320 190s150 400 350 400"/>
+    <path d="M-30 622C170 622 120 222 320 222s150 400 350 400"/>
+    <path d="M-30 654C170 654 120 254 320 254s150 400 350 400"/>
+    <path d="M-30 686C170 686 120 286 320 286s150 400 350 400"/>
+    <path d="M-30 718C170 718 120 318 320 318s150 400 350 400"/>
+  </g>
+  <rect y="718" width="600" height="82" fill="#c6d0bb"/>
+  <path d="M42 718h516" stroke="#171717" stroke-width="2"/>
+  <text x="42" y="754" font-family="Arial,sans-serif" font-size="18" fill="#171717">ПОЙМАТЬ РИТМ</text>
+</svg>
