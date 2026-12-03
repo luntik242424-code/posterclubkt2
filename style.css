@@ -107,7 +107,6 @@ input[aria-invalid="true"] { border: 2px solid #ac3013; }
 .footer { padding-block: 42px; display: flex; align-items: start; justify-content: space-between; gap: 32px; }
 .footer-logo { font-size: 23px; font-weight: 800; letter-spacing: -1px; }
 .footer p { color: var(--muted); margin-top: 8px; font-size: 14px; }
-.footer .footer-note { margin-top: 20px; }
 .footer nav { display: flex; gap: 28px; padding-top: 5px; font-size: 14px; }
 @media (max-width: 1050px) {
   .container { width: calc(100% - 56px); }

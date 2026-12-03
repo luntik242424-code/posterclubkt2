@@ -121,5 +121,5 @@ contactForm.addEventListener('submit', function (event) {
     nameInput.reportValidity();
     return;
   }
-  formMessage.textContent = 'Данные проверены. Это демонстрационная форма: реальная отправка не подключена. Данные никуда не отправлены.';
+  formMessage.textContent = 'Данные проверены. Отправка пока не подключена. Данные никуда не отправлены.';
 });
