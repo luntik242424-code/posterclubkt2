@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="POSTER CLUB: три авторских постера для дома и рабочего места. Посмотрите коллекцию и рассчитайте стоимость заказа.">
+  <meta name="theme-color" content="#F5F3EE">
+  <link rel="icon" href="images/form.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <title>POSTER CLUB | Постеры для твоей комнаты</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="#" aria-label="POSTER CLUB, в начало">POSTER<span>CLUB<span class="logo-dot">●</span></span></a>
+      <button class="menu-button" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu" id="menu" aria-label="Основная навигация">
+        <a href="#posters">Постеры</a><a href="#steps">Как заказать</a><a href="#prices">Цены</a><a href="#faq">Вопросы</a><a href="#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Немного графики. Много настроения.</p>
+        <h1 id="hero-title">ПОСТЕРЫ,<br>КОТОРЫЕ<br><span>МЕНЯЮТ</span><br>КОМНАТУ</h1>
+        <p class="hero-text">Авторские постеры для дома и рабочего места. Выбирай дизайн, а мы напечатаем.</p>
+        <a class="button" href="#posters">Смотреть постеры</a>
+      </div>
+      <div class="hero-art">
+        <div class="hero-frame"><img src="images/form.svg" width="600" height="800" alt="Постер FORM с оранжевым кругом и чёрной аркой"></div>
+        <span class="hero-sticker">МЕСТО<br>ДЛЯ ИСКУССТВА</span>
+        <p class="hero-caption">Одна свободная стена. Новый взгляд на комнату.</p>
+      </div>
+    </section>
+
+    <section class="posters section container" id="posters" aria-labelledby="posters-title">
+      <div class="section-heading"><h2 id="posters-title">Найди свой постер</h2><p>Три работы, три разных настроения.<br>Переверни карточку, чтобы узнать больше.</p></div>
+      <div class="poster-grid">
+        <article class="poster-item">
+          <button class="poster-card" type="button" aria-label="FORM: показать описание" aria-pressed="false">
+            <span class="card-inner">
+              <span class="card-front"><img src="images/form.svg" width="600" height="800" alt="FORM: круг, прямоугольник и арка"></span>
+              <span class="card-back"><strong>FORM</strong><span>Круг, арка и немного цвета. Простая геометрия, которая собирает пространство вокруг себя.</span><span class="card-note">Для светлой комнаты и чистых линий.<br>30 × 40 см · без рамы</span></span>
+            </span>
+          </button>
+          <div class="poster-label"><h3>FORM</h3><span>690 ₽</span></div><p>Геометрия в простом</p>
+        </article>
+        <article class="poster-item">
+          <button class="poster-card" type="button" aria-label="NIGHT: показать описание" aria-pressed="false">
+            <span class="card-inner">
+              <span class="card-front"><img src="images/night.svg" width="600" height="800" alt="NIGHT: яркий круг над тёмными ступенями"></span>
+              <span class="card-back"><strong>NIGHT</strong><span>Тихий город после заката. Тёмные силуэты и один яркий акцент, на котором хочется задержать взгляд.</span><span class="card-note">Для уютного уголка и вечернего света.<br>30 × 40 см · без рамы</span></span>
+            </span>
+          </button>
+          <div class="poster-label"><h3>NIGHT</h3><span>690 ₽</span></div><p>После заката</p>
+        </article>
+        <article class="poster-item">
+          <button class="poster-card" type="button" aria-label="MOTION: показать описание" aria-pressed="false">
+            <span class="card-inner">
+              <span class="card-front"><img src="images/motion.svg" width="600" height="800" alt="MOTION: изгибающиеся линии и оранжевый круг"></span>
+              <span class="card-back"><strong>MOTION</strong><span>Линии повторяются, изгибаются и задают свой ритм. Немного движения даже в самый спокойный день.</span><span class="card-note">Для рабочего места и новых идей.<br>30 × 40 см · без рамы</span></span>
+            </span>
+          </button>
+          <div class="poster-label"><h3>MOTION</h3><span>690 ₽</span></div><p>Поймать ритм</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery section" aria-labelledby="gallery-title">
+      <div class="container gallery-grid">
+        <div class="gallery-copy"><p class="eyebrow">Примерь к своей стене</p><h2 id="gallery-title">Маленькая деталь.<br>Другое ощущение.</h2><p>Над столом, рядом с любимым креслом или на полке. Найди место, которое хочется сделать своим.</p>
+          <div class="slide-info" aria-live="polite" aria-atomic="true"><h3 id="slide-title">FORM</h3><p id="slide-description">Тёплый акцент для светлой стены.</p><span id="slide-count">1 / 3</span></div>
+          <div class="slider-controls"><button class="button button-outline" id="prev" type="button">Назад</button><button class="button button-outline" id="next" type="button">Вперёд</button></div>
+        </div>
+        <div class="slider" aria-label="Галерея постеров">
+          <div class="slide scene-form"><div class="gallery-frame"><img src="images/form.svg" width="600" height="800" alt="FORM в раме на светлой стене"></div><span class="shelf"></span></div>
+          <div class="slide scene-night" hidden><div class="gallery-frame"><img src="images/night.svg" width="600" height="800" alt="NIGHT в раме на серо-голубой стене"></div><span class="shelf"></span></div>
+          <div class="slide scene-motion" hidden><div class="gallery-frame"><img src="images/motion.svg" width="600" height="800" alt="MOTION в раме на светло-зелёной стене"></div><span class="shelf"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps section container" id="steps" aria-labelledby="steps-title">
+      <div class="section-heading"><h2 id="steps-title">От выбора до стены</h2><p>Всё начинается с постера, который тебе нравится.</p></div>
+      <div class="steps-grid">
+        <div class="step"><span class="step-number">1</span><h3>Выбери постер</h3><p>Геометрия, ночной город или абстракция. Что ближе тебе?</p></div>
+        <div class="step"><span class="step-number">2</span><h3>Укажи количество</h3><p>Рассчитай стоимость одного постера или целой композиции.</p></div>
+        <div class="step"><span class="step-number">3</span><h3>Оставь заявку</h3><p>В настоящем магазине мы бы уточнили детали по почте. Здесь форма учебная.</p></div>
+      </div>
+    </section>
+
+    <section class="prices section" id="prices" aria-labelledby="prices-title">
+      <div class="container price-grid">
+        <div class="price-copy"><p class="eyebrow">Один формат. Простая цена.</p><h2 id="prices-title">Искусство<br>без сложностей</h2><p class="price">690 <span>₽ / постер</span></p><p>Размер 30 × 40 см. Плотная матовая бумага.<br>Постер без рамы. Все три дизайна по одной цене.</p></div>
+        <form class="calculator" id="calculator" novalidate>
+          <h3>Посчитаем твой заказ</h3><label for="quantity">Количество постеров</label>
+          <div class="calculator-row"><input id="quantity" name="quantity" type="number" min="1" step="1" value="1" inputmode="numeric" required aria-describedby="quantity-help calc-error"><span>× 690 ₽</span></div>
+          <p class="field-help" id="quantity-help">Введи целое число больше нуля.</p><p class="error" id="calc-error" aria-live="polite"></p>
+          <button class="button" type="submit">Рассчитать</button>
+          <p class="total" aria-live="polite" aria-atomic="true">Итого: <output id="total">690 ₽</output></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="faq section container" id="faq" aria-labelledby="faq-title">
+      <div class="section-heading"><h2 id="faq-title">Есть вопросы?</h2><p>Собрали самое главное.</p></div>
+      <div class="faq-list">
+        <div class="faq-item"><h3><button class="faq-button" id="question-1" type="button" aria-expanded="false" aria-controls="answer-1">Сколько стоит один постер?<span aria-hidden="true">+</span></button></h3><div class="faq-answer" id="answer-1" role="region" aria-labelledby="question-1" hidden><p>Один постер стоит 690 рублей. Цена одинакова для всех трёх дизайнов. Рама в стоимость не входит.</p></div></div>
+        <div class="faq-item"><h3><button class="faq-button" id="question-2" type="button" aria-expanded="false" aria-controls="answer-2">Какие размеры доступны?<span aria-hidden="true">+</span></button></h3><div class="faq-answer" id="answer-2" role="region" aria-labelledby="question-2" hidden><p>В этой коллекции один размер: 30 × 40 см. Для него удобно подобрать стандартную раму.</p></div></div>
+        <div class="faq-item"><h3><button class="faq-button" id="question-3" type="button" aria-expanded="false" aria-controls="answer-3">Сколько времени занимает печать?<span aria-hidden="true">+</span></button></h3><div class="faq-answer" id="answer-3" role="region" aria-labelledby="question-3" hidden><p>Для учебного проекта указан примерный срок: 2–3 рабочих дня. Этот сайт демонстрационный, настоящие заказы и печать не выполняются.</p></div></div>
+        <div class="faq-item"><h3><button class="faq-button" id="question-4" type="button" aria-expanded="false" aria-controls="answer-4">Как оформить заказ?<span aria-hidden="true">+</span></button></h3><div class="faq-answer" id="answer-4" role="region" aria-labelledby="question-4" hidden><p>Выбери постер, рассчитай стоимость и заполни форму ниже. В учебной версии можно проверить форму, но отправка заявки не подключена.</p></div></div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid"><div><p class="eyebrow">Осталось познакомиться</p><h2 id="contact-title">Твоя стена<br>ждёт перемен</h2><p>Оставь имя и email в форме.</p><p class="demo-note">Это учебный проект. Форма проверяет данные,<br>но не отправляет их и не сохраняет.</p></div>
+        <form class="contact-form" id="contact-form">
+          <label for="name">Имя</label><input id="name" name="name" type="text" placeholder="Как тебя зовут?" autocomplete="given-name" maxlength="80" required>
+          <label for="email">Email</label><input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          <button class="button button-dark" type="submit">Отправить</button><p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer container"><div><a class="footer-logo" href="#">POSTER CLUB<span class="logo-dot">●</span></a><p>Постеры для пространства, в котором ты живёшь.</p><p class="footer-note">Учебный проект · КТ 2 · HTML / CSS / JS</p></div><nav aria-label="Навигация в подвале"><a href="#posters">Постеры</a><a href="#prices">Цены</a><a href="#contact">Контакты</a></nav></footer>
+</body>
+</html>
